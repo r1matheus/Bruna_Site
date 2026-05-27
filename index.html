@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bruna ❤️</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      background: linear-gradient(135deg, #ff7eb3, #ff4d6d);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+    }
+
+    .card{
+      width:100%;
+      max-width:350px;
+      background:white;
+      border-radius:25px;
+      padding:30px 20px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+      text-align:center;
+    }
+
+    h1{
+      margin-bottom:25px;
+      color:#ff4d6d;
+      font-size:28px;
+    }
+
+    .status{
+      background:#f7f7f7;
+      border-radius:18px;
+      padding:20px;
+      margin-bottom:18px;
+      transition:0.3s;
+    }
+
+    .status:hover{
+      transform:scale(1.03);
+    }
+
+    .texto{
+      font-size:22px;
+      font-weight:bold;
+      margin-bottom:10px;
+      color:#333;
+    }
+
+    .emoji{
+      font-size:55px;
+    }
+
+    .triste{
+      border-left:6px solid #777;
+    }
+
+    .feliz{
+      border-left:6px solid #ff4d6d;
+      background:#fff0f4;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1> 💘</h1>
+
+    <div class="status triste">
+      <div class="texto">
+        Matheus sem Bruna
+      </div>
+
+      <div class="emoji">😔</div>
+    </div>
+
+    <div class="status feliz">
+      <div class="texto">
+        Matheus com Bruna
+      </div>
+
+      <div class="emoji">😎❤️</div>
+    </div>
+  </div>
+
+</body>
+</html>
